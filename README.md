@@ -40,6 +40,7 @@
 </style>
 
 <div class="cv-header">
+  
   <h1>Curriculum Vitae</h1>
   <div class="language-switch">
     <button id="btn-eng" class="active" onclick="switchLanguage('en')">ENG</button>
@@ -49,7 +50,7 @@
 </div>
 <div id="cv-en" markdown="1">
 # 👋 Hello! I'm Kim Hyeongbeom.
-> **AI Researcher** specializing in Change Captioning | B.S. in Life Sciences & EECS
+> **AI Researcher** specializing in Change Captioning & Localization | B.S. in Life Sciences & EECS
 
 [GitHub](https://github.com/hbk08101) | [LinkedIn](https://www.linkedin.com/in/%ED%98%95%EB%B2%94-%EA%B9%80-328574410/)
 📧 081007a@gmail.com / hbk08101@gm.gist.ac.kr | 📍 Gwangju, South Korea
@@ -64,13 +65,14 @@
 
 ### **Gwangju Institute of Science and Technology (GIST)**
 *Feb 2019 – Aug 2025*
-* **B.S., Double Major:** Life Sciences and Electrical Engineering & Computer Science
+* **B.S.:** Double Major in Life Sciences and Electrical Engineering & Computer Science
 * **Minor:** AI Convergence
 * **GPA:** 4.02 / 4.5 *(Graduated with Honors)*
 
 ### **Gwangju Science Academy (Specialized Academy for the Gifted; High School Equivalent)**
 *Mar 2016 – Jan 2019*
-* **Highlights:** 1 Year Early Admission, Outstanding R&E Grand Prize (Environmental Purification Project)
+* **Highlights:** 1 Year Early Admission
+* **Prize:** Outstanding R&E Grand Prize (Environmental Purification Project)
 * **Leadership:** Student Council Treasurer
 
 ---
@@ -97,10 +99,10 @@
 
 * 📄 **[C3-Bench: A Context-Aware Change Captioning Benchmark]**
   * *Co-author* | Published at **ECCV 2026**
-<!--
+
 * 📄 **[Your Large Vision-Language Model Already Knows How to Localize Changes]**
   * *Co-author* | Published at **ICLR 2027**
--->
+  
 ---
 
 ## 💡 Tech Stack & Interests
@@ -170,7 +172,124 @@
 
 <div id="cv-ko" markdown="1" style="display: none;">
 
-<!-- 한국어 CV 전체 -->
+# 👋 안녕하십니까, 김형범입니다.
+> **AI 연구원** 변화 캡셔닝 및 구획화 | 생명과학 & 컴퓨터공학 복수전공
+
+[깃허브](https://github.com/hbk08101) | [링크드인](https://www.linkedin.com/in/%ED%98%95%EB%B2%94-%EA%B9%80-328574410/)
+📧 081007a@gmail.com / hbk08101@gm.gist.ac.kr | 📍 전남광주 광산구
+
+---
+
+## 🎓 학력사항
+
+### **한양대학교 법학전문대학원**
+*27년 3월 - 현재*
+* 법학전문석사 학위과정 진행 중 
+
+### **광주과학기술원 (GIST)**
+*19년 2월 – 25년 8월*
+* **학사:** 생명과학 & 컴퓨터공학 복수전공 학위취득
+* **부전공:** AI 융합
+* **GPA:** 4.02 / 4.5 *(우수졸업상 수상)*
+
+### **과학영재학교 광주과학고등학교**
+*16년 3월 – 19년 1월*
+* **특이사항:** 1년 조기입학
+* **수상:** 교내 R&E 대상 수상 (환경정화 프로젝트)
+* **리더십:** 1년간 학생회 총무로써 기여
+
+---
+
+## 🔬 경력사항
+
+### **연구원** | ACSL Lab @ GIST
+*25년 8월 – 27년 2월*
+* 변화 캡셔닝 모델 벤치마크 연구 수행
+* 광범위 데이터 수집·라벨링 작업 관리 및 수행
+
+### **인턴** | AI혁신부 @ 광주은행
+*26년 2월 - 26년 8월*
+* 국내 AI 전환 현황에 기초한 시장조사 수행
+* 사내 AI 해커톤 아이디어 수 종류에 대한 PoC 및 MVP 설계
+
+### **학부연구생** | ACSL Lab @ GIST
+*24년 9월 – 25년 8월*
+* 변화 캡셔닝 방법론을 개선하고 확장하는 연구 수행
+
+---
+
+## 📚 연구출판
+
+* 📄 **[C3-Bench: A Context-Aware Change Captioning Benchmark]**
+  * *공저자* | **ECCV 2026** 게재
+
+* 📄 **[Your Large Vision-Language Model Already Knows How to Localize Changes]**
+  * *공저자* | **ICLR 2027** 게재
+  
+---
+
+## 💡 기술 스택 및 관심 분야
+
+| 카테고리 | 세부사항 |
+| :--- | :--- |
+| **Languages** | `Python` `C variants` `Java` `Bash` `SQL` |
+| **AI & ML** | `AI Modeling` `Language Model` `Change Captioning` `Change Localization` |
+
+---
+
+<h2>📜 어학 및 자격증</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>자격명</th>
+      <th>점수</th>
+      <th>취득일자</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>TOEIC</td>
+      <td>870</td>
+      <td>26.03.15.</td>
+    </tr>
+    <tr>
+      <td>TEPS</td>
+      <td>407</td>
+      <td>26.06.13.</td>
+    </tr>
+    <tr>
+      <td>JLPT</td>
+      <td>N1</td>
+      <td>26.08.18.</td>
+    </tr>
+    <tr>
+      <td>정보처리기사</td>
+      <td>합격</td>
+      <td>26.12.18.</td>
+    </tr>
+    <tr>
+      <td>빅데이터분석기사</td>
+      <td>합격</td>
+      <td>26.12.18.</td>
+    </tr>
+    <tr>
+      <td>SQLD</td>
+      <td>합격</td>
+      <td>26.06.19.</td>
+    </tr>
+    <tr>
+      <td>ADsP</td>
+      <td>합격</td>
+      <td>26.08.28.</td>
+    </tr>
+    <tr>
+      <td>한국사능력검정시험</td>
+      <td>1급</td>
+      <td>26.06.05</td>
+    </tr>
+  </tbody>
+</table>
 
 </div>
 
