@@ -37,6 +37,44 @@
 .language-switch button:hover {
   color: #0969da;
 }
+
+
+.profile-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+  margin-bottom: 24px;
+}
+
+.profile-intro {
+  flex: 1;
+  min-width: 0;
+}
+
+.profile-intro h1 {
+  margin-top: 0;
+}
+
+.profile-photo {
+  width: 150px;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+  .profile-header {
+    gap: 12px;
+  }
+
+  .profile-photo {
+    width: 100px;
+    height: 130px;
+  }
+}
 </style>
 
 <div class="cv-header">
@@ -48,9 +86,21 @@
     <button id="btn-kor" onclick="switchLanguage('ko')">KOR</button>
   </div>
 </div>
+
 <div id="cv-en" markdown="1">
-# 👋 Hello! I'm Kim Hyeongbeom.
-> **AI Researcher** specializing in Change Captioning & Localization | Male, Born in 2001
+
+<div class="profile-header">
+  <div class="profile-intro">
+    <h1>👋 Hello! I’m Kim Hyeongbeom.</h1>
+    <p><strong>AI Researcher</strong> specializing in Change Captioning | Male, Born in 2001 </p>
+  </div>
+
+  <img
+    src="assets/profile.jpg"
+    alt="Kim Hyeongbeom"
+    class="profile-photo"
+  />
+</div>
 
 [GitHub](https://github.com/hbk08101) | [LinkedIn](https://www.linkedin.com/in/%ED%98%95%EB%B2%94-%EA%B9%80-328574410/)
 📧 081007a@gmail.com / hbk08101@gm.gist.ac.kr | 📍 Gwangju, South Korea
@@ -79,7 +129,7 @@
 
 ## 🔬 Experience
 
-### **Research Staff** | ACSL Lab @ GIST
+### **Research Staff** | [ACSL Lab](https://uehwan.github.io/) @ GIST
 *Aug 2025 – Feb 2027*
 * Conducted research on Change Captioning model benchmarks.
 * Managed and performed extensive data collection and labeling tasks.
@@ -89,7 +139,7 @@
 * Conducted market research on domestic AI transformation.
 * Designed PoC and MVP of several corporate AI hackathon ideas.
 
-### **Research Intern** | ACSL Lab @ GIST
+### **Research Intern** | [ACSL Lab](https://uehwan.github.io/) @ GIST
 *Sep 2024 – Aug 2025*
 * Participated in a DL study group, following this course: [CS231n: Deep Learning for Computer Vision](https://cs231n.stanford.edu/index.html)
 * Conducted research on improving and extending Change Captioning methods.
@@ -178,8 +228,18 @@
 
 <div id="cv-ko" markdown="1" style="display: none;">
 
-# 👋 반갑습니다. 김형범입니다.
-> 변화 캡셔닝 및 구획화 분야 **AI 연구원** | 2001년생 남성
+<div class="profile-header">
+  <div class="profile-intro">
+    <h1>👋 반갑습니다. 김형범입니다.</h1>
+    <p>변화 캡셔닝 및 구획화 분야 <strong>AI 연구원</strong> | 2001년생 남성</p>
+  </div>
+
+  <img
+    src="assets/profile.jpg"
+    alt="Kim Hyeongbeom"
+    class="profile-photo"
+  />
+</div>
 
 [깃허브](https://github.com/hbk08101) | [링크드인](https://www.linkedin.com/in/%ED%98%95%EB%B2%94-%EA%B9%80-328574410/)
 📧 081007a@gmail.com / hbk08101@gm.gist.ac.kr | 📍 전남광주 광산구
@@ -208,7 +268,7 @@
 
 ## 🔬 경력사항
 
-### **연구원** | ACSL Lab @ GIST
+### **연구원** | [ACSL Lab](https://uehwan.github.io/) @ GIST
 *25년 8월 – 27년 2월*
 * 변화 캡셔닝 모델 벤치마크 연구 수행
 * 광범위 데이터 수집·라벨링 작업 관리 및 수행
@@ -218,7 +278,7 @@
 * 국내 AI 전환 현황에 기초한 시장조사 수행
 * 사내 AI 해커톤 아이디어 수 종류에 대한 PoC 및 MVP 설계
 
-### **학부연구생** | ACSL Lab @ GIST
+### **학부연구생** | [ACSL Lab](https://uehwan.github.io/) @ GIST
 *24년 9월 – 25년 8월*
 * 다음 강좌를 따라 딥러닝 스터디 참여: [CS231n: Deep Learning for Computer Vision](https://cs231n.stanford.edu/index.html)
 * 변화 캡셔닝 방법론을 개선하고 확장하는 연구 수행
