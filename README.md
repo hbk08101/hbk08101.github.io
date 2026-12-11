@@ -178,7 +178,7 @@
 <div id="cv-ko" markdown="1" style="display: none;">
 
 # 👋 반갑습니다. 김형범입니다.
-> **AI 연구원** 변화 캡셔닝 및 구획화 분야 | 2001년생 남성
+> 변화 캡셔닝 및 구획화 분야 **AI 연구원** | 2001년생 남성
 
 [깃허브](https://github.com/hbk08101) | [링크드인](https://www.linkedin.com/in/%ED%98%95%EB%B2%94-%EA%B9%80-328574410/)
 📧 081007a@gmail.com / hbk08101@gm.gist.ac.kr | 📍 전남광주 광산구
