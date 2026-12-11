@@ -100,7 +100,7 @@
 * 📄 **[C3-Bench: A Context-Aware Change Captioning Benchmark](https://eccv.ecva.net/virtual/2026/poster/3688)**
   * *Co-author* | Published at **ECCV 2026**
 
-* 📄 **[Your Large Vision-Language Model Already Knows How to Localize Changes]()**
+* 📄 **[Your Large Vision-Language Model Already Knows How to Localize Changes](about:blank)**
   * *Co-author* | Published at **ICLR 2027**
   
 ---
@@ -109,7 +109,7 @@
 
 | Category | Details |
 | :--- | :--- |
-| **Languages** | `Python` `C variants` `Java` `Bash` `SQL` |
+| **Languages** | `Python` `C variants` `Java` `Bash` `SQL` `R` |
 | **AI & ML** | `AI Modeling` `Language Model` `Change Captioning` `Change Localization` |
 
 ---
@@ -172,7 +172,7 @@
 
 <div id="cv-ko" markdown="1" style="display: none;">
 
-# 👋 안녕하십니까, 김형범입니다.
+# 👋 반갑습니다. 김형범입니다.
 > **AI 연구원** 변화 캡셔닝 및 구획화 | 생명과학 & 컴퓨터공학 복수전공
 
 [깃허브](https://github.com/hbk08101) | [링크드인](https://www.linkedin.com/in/%ED%98%95%EB%B2%94-%EA%B9%80-328574410/)
@@ -223,7 +223,7 @@
 * 📄 **[C3-Bench: A Context-Aware Change Captioning Benchmark](https://eccv.ecva.net/virtual/2026/poster/3688)**
   * *공저자* | **ECCV 2026** 게재
 
-* 📄 **[Your Large Vision-Language Model Already Knows How to Localize Changes]()**
+* 📄 **[Your Large Vision-Language Model Already Knows How to Localize Changes](about:blank)**
   * *공저자* | **ICLR 2027** 게재
   
 ---
@@ -232,7 +232,7 @@
 
 | 카테고리 | 세부사항 |
 | :--- | :--- |
-| **Languages** | `Python` `C variants` `Java` `Bash` `SQL` |
+| **Languages** | `Python` `C variants` `Java` `Bash` `SQL` `R` |
 | **AI & ML** | `AI Modeling` `Language Model` `Change Captioning` `Change Localization` |
 
 ---
