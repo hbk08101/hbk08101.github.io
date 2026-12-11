@@ -69,7 +69,7 @@
 * **Minor:** AI Convergence
 * **GPA:** 4.02 / 4.5 *(Graduated with Honors)*
 
-### **Gwangju Science Academy (Specialized Academy for the Gifted; High School Equivalent)**
+### **Gwangju Science Academy for the Gifted (High School Equivalent)**
 *Mar 2016 – Jan 2019*
 * **Highlights:** 1 Year Early Admission
 * **Prize:** Outstanding R&E Grand Prize (Environmental Purification Project)
@@ -97,10 +97,10 @@
 
 ## 📚 Publications
 
-* 📄 **[C3-Bench: A Context-Aware Change Captioning Benchmark]**
+* 📄 **[C3-Bench: A Context-Aware Change Captioning Benchmark](https://eccv.ecva.net/virtual/2026/poster/3688)**
   * *Co-author* | Published at **ECCV 2026**
 
-* 📄 **[Your Large Vision-Language Model Already Knows How to Localize Changes]**
+* 📄 **[Your Large Vision-Language Model Already Knows How to Localize Changes]()**
   * *Co-author* | Published at **ICLR 2027**
   
 ---
@@ -220,10 +220,10 @@
 
 ## 📚 연구출판
 
-* 📄 **[C3-Bench: A Context-Aware Change Captioning Benchmark]**
+* 📄 **[C3-Bench: A Context-Aware Change Captioning Benchmark](https://eccv.ecva.net/virtual/2026/poster/3688)**
   * *공저자* | **ECCV 2026** 게재
 
-* 📄 **[Your Large Vision-Language Model Already Knows How to Localize Changes]**
+* 📄 **[Your Large Vision-Language Model Already Knows How to Localize Changes]()**
   * *공저자* | **ICLR 2027** 게재
   
 ---
