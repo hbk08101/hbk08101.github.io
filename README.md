@@ -50,7 +50,7 @@
 </div>
 <div id="cv-en" markdown="1">
 # 👋 Hello! I'm Kim Hyeongbeom.
-> **AI Researcher** specializing in Change Captioning & Localization | B.S. in Life Sciences & EECS
+> **AI Researcher** specializing in Change Captioning & Localization | Male, Born in 2001
 
 [GitHub](https://github.com/hbk08101) | [LinkedIn](https://www.linkedin.com/in/%ED%98%95%EB%B2%94-%EA%B9%80-328574410/)
 📧 081007a@gmail.com / hbk08101@gm.gist.ac.kr | 📍 Gwangju, South Korea
@@ -92,6 +92,11 @@
 ### **Research Intern** | ACSL Lab @ GIST
 *Sep 2024 – Aug 2025*
 * Conducted research on improving and extending Change Captioning methods.
+
+### **Military Service** | The 1st Infantry Division @ Paju
+*Jan 2023 - Jul 2024*
+* Served as a medic in Forward Edge of Battle Area and at Guard Post.
+* Honorably discharged with the final rank of Sergeant.
 
 ---
 
@@ -173,7 +178,7 @@
 <div id="cv-ko" markdown="1" style="display: none;">
 
 # 👋 반갑습니다. 김형범입니다.
-> **AI 연구원** 변화 캡셔닝 및 구획화 | 생명과학 & 컴퓨터공학 복수전공
+> **AI 연구원** 변화 캡셔닝 및 구획화 분야 | 2001년생 남성
 
 [깃허브](https://github.com/hbk08101) | [링크드인](https://www.linkedin.com/in/%ED%98%95%EB%B2%94-%EA%B9%80-328574410/)
 📧 081007a@gmail.com / hbk08101@gm.gist.ac.kr | 📍 전남광주 광산구
@@ -215,6 +220,11 @@
 ### **학부연구생** | ACSL Lab @ GIST
 *24년 9월 – 25년 8월*
 * 변화 캡셔닝 방법론을 개선하고 확장하는 연구 수행
+
+### **병역** | 육군제1사단 @ 파주
+*23년 1월 - 24년 7월*
+* FEBA 및 GP에서 의무병으로 복무
+* 최종계급 병장으로 만기전역
 
 ---
 
