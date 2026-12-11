@@ -40,7 +40,7 @@
 </style>
 
 <div class="cv-header">
-  <h1>HOME</h1>
+  <h1>Curriculum Vitae</h1>
   <div class="language-switch">
     <button id="btn-eng" class="active" onclick="switchLanguage('en')">ENG</button>
     <span>|</span>
