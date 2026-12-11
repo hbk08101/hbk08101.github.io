@@ -107,7 +107,7 @@
 
 | Category | Details |
 | :--- | :--- |
-| **Languages** | `Python` `C*` `Java` `Bash` `SQL` |
+| **Languages** | `Python` `C variants` `Java` `Bash` `SQL` |
 | **AI & ML** | `AI Modeling` `Language Model` `Change Captioning` `Change Localization` |
 
 ---
