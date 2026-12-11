@@ -93,9 +93,9 @@
 *Sep 2024 – Aug 2025*
 * Conducted research on improving and extending Change Captioning methods.
 
-### **Military Service** | The 1st Infantry Division @ Paju
+### **Military Service** | The 1st Infantry Division @ Imjin-River, Paju
 *Jan 2023 - Jul 2024*
-* Served as a medic in Forward Edge of Battle Area and at Guard Post.
+* Served as a medic in Forward Edge of Battle Area and at General Outpost.
 * Honorably discharged with the final rank of Sergeant.
 
 ---
@@ -221,9 +221,9 @@
 *24년 9월 – 25년 8월*
 * 변화 캡셔닝 방법론을 개선하고 확장하는 연구 수행
 
-### **병역** | 육군제1사단 @ 파주
+### **군복무** | 육군제1사단 @ 파주 임진강
 *23년 1월 - 24년 7월*
-* FEBA 및 GP에서 의무병으로 복무
+* FEBA 부대 및 GOP 소초에서 의무병으로 복무
 * 최종계급 병장으로 만기전역
 
 ---
