@@ -91,6 +91,7 @@
 
 ### **Research Intern** | ACSL Lab @ GIST
 *Sep 2024 – Aug 2025*
+* Participated in a DL study group, following this course: [CS231n: Deep Learning for Computer Vision](https://cs231n.stanford.edu/index.html)
 * Conducted research on improving and extending Change Captioning methods.
 
 ### **Military Service** | The 1st Infantry Division @ Imjin-River, Paju
@@ -219,6 +220,7 @@
 
 ### **학부연구생** | ACSL Lab @ GIST
 *24년 9월 – 25년 8월*
+* 다음 강좌를 따라 딥러닝 스터디 참여: [CS231n: Deep Learning for Computer Vision](https://cs231n.stanford.edu/index.html)
 * 변화 캡셔닝 방법론을 개선하고 확장하는 연구 수행
 
 ### **군복무** | 육군제1사단 @ 파주 임진강
