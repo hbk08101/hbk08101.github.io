@@ -112,18 +112,60 @@
 
 ---
 
-## 📜 Languages & Certifications
+<h2>📜 Languages & Certifications</h2>
 
-| Certificate | Score | Date |
-| :--- | :--- | :--- |
-| **TOEIC** (Test Of English for International Communication) | 870 | *Mar 15, 2026* |
-| **TEPS** (Test of English Proficiency developed by Seoul National University) | 407 | *Jun 13, 2026* |
-| **JLPT** (Japanese Language Proficiency Test) | N1 | *Aug 18, 2026* |
-| **Engineer Information Processing** | Certified | *Dec 18, 2026* |
-| **Bigdata Analysis Engineer** | Certified | *Dec 18, 2026* |
-| **SQLD** (SQL Developer) | Certified | *Jun 19, 2026* |
-| **ADsP** (Advanced Data Analytics Semi-Professional) | Certified | *Aug 28, 2026* |
-| **Korean History Proficiency Test** | Level 1 | *Jun 5, 2026* |
+<table>
+  <thead>
+    <tr>
+      <th>Certificate</th>
+      <th>Score</th>
+      <th>Date</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>TOEIC</td>
+      <td>870</td>
+      <td>Mar 15, 2026</td>
+    </tr>
+    <tr>
+      <td>TEPS</td>
+      <td>407</td>
+      <td>Jun 13, 2026</td>
+    </tr>
+    <tr>
+      <td>JLPT</td>
+      <td>N1</td>
+      <td>Aug 18, 2026</td>
+    </tr>
+    <tr>
+      <td>Engineer Information Processing</td>
+      <td>Certified</td>
+      <td>Dec 18, 2026</td>
+    </tr>
+    <tr>
+      <td>Bigdata Analysis Engineer</td>
+      <td>Certified</td>
+      <td>Dec 18, 2026</td>
+    </tr>
+    <tr>
+      <td>SQLD</td>
+      <td>Certified</td>
+      <td>Jun 19, 2026</td>
+    </tr>
+    <tr>
+      <td>ADsP</td>
+      <td>Certified</td>
+      <td>Aug 28, 2026</td>
+    </tr>
+    <tr>
+      <td>Korean History Proficiency Test</td>
+      <td>Level 1</td>
+      <td>Jun 5, 2026</td>
+    </tr>
+  </tbody>
+</table>
+
 </div>
 
 <div id="cv-ko" markdown="1" style="display: none;">
