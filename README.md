@@ -221,6 +221,11 @@
       <td>Level 1</td>
       <td>Jun 5, 2026</td>
     </tr>
+    <tr>
+      <td>Driver's License</td>
+      <td>1st Class Ordinary</td>
+      <td>Feb 19, 2021</td>
+    </tr>
   </tbody>
 </table>
 
@@ -359,6 +364,11 @@
       <td>한국사능력검정시험</td>
       <td>1급</td>
       <td>26.06.05.</td>
+    </tr>
+    <tr>
+      <td>운전면허</td>
+      <td>1종보통</td>
+      <td>21.02.19</td>
     </tr>
   </tbody>
 </table>
